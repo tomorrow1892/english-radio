@@ -3,58 +3,58 @@
     {
       "url": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html",
       "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
-      "title_ja": "NHK ONEのご利用にあたっての確認手続き",
+      "title_ja": "NHK ONEの利用意向確認について",
       "date": "Sat, 08 Aug 2026 21:54:30 +0900",
-      "summary": "NHK is asking website visitors to confirm their intention to use its service before accessing certain web pages under the guidelines for NHK ONE.",
+      "summary": "Users accessing NHK ONE are required to confirm their intention of use before viewing page content.",
       "sentences": [
         {
-          "en": "To access certain pages on the website, visitors are required to confirm their intention to use the service.",
-          "ja": "ウェブサイト上の特定のページにアクセスするには、利用意向の確認が求められます。"
+          "en": "Users trying to view certain pages on NHK ONE are being asked to confirm their intention of use.",
+          "ja": "NHK ONEでページを閲覧しようとするユーザーは、利用意向の確認を求められています。"
         },
         {
-          "en": "This procedure is part of the official guidelines for using NHK ONE, a digital platform provided by Japan's public broadcaster.",
-          "ja": "この手続きは、日本の公共放送局が提供するデジタルプラットフォーム「NHK ONE」のご利用にあたっての案内の一環です。"
+          "en": "This confirmation prompt appears before access to the main content is granted.",
+          "ja": "この確認画面は、メインコンテンツへのアクセスが許可される前に表示されます。"
         },
         {
-          "en": "The broadcaster is introducing this verification step to help manage its online content effectively.",
-          "ja": "放送局は、オンラインコンテンツを効果的に管理するためにこの確認ステップを導入しています。"
+          "en": "It is an essential step regarding the usage terms of the NHK ONE service.",
+          "ja": "これは、NHK ONEサービスの利用にあたって必要な手順となっています。"
         },
         {
-          "en": "Users are requested to review the notice before continuing to the main content.",
-          "ja": "利用者はメインコンテンツに進む前に、案内を確認することが求められています。"
+          "en": "Visitors must complete this process to proceed to the desired page.",
+          "ja": "訪問者は希望するページへ進むために、この手続きを完了する必要があります。"
         },
         {
-          "en": "NHK continues to refine its digital services to ensure a reliable online experience for all viewers.",
-          "ja": "NHKは、すべての視聴者に信頼性の高いオンライン体験を提供するため、デジタルサービスの改善を続けています。"
+          "en": "NHK aims to ensure that users agree to the terms before providing full access.",
+          "ja": "NHKは、完全なアクセスを提供する前にユーザーが利用規約に同意することを確認しようとしています。"
         }
       ]
     },
     {
       "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
       "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
-      "title_ja": "NHK ONEの利用意向確認について",
+      "title_ja": "NHK ONEの利用確認手続きについて",
       "date": "Sat, 08 Aug 2026 23:17:32 +0900",
-      "summary": "NHK is asking online users to confirm their intention to use its digital service, NHK ONE, before viewing certain web content.",
+      "summary": "NHK has added a usage confirmation step for visitors accessing its digital platform, NHK ONE. Users are asked to confirm their intention before viewing the online content.",
       "sentences": [
         {
-          "en": "Japan's public broadcaster, NHK, is currently asking online users to confirm their intention to use its digital service, NHK ONE.",
-          "ja": "日本の公共放送であるNHKは現在、デジタルサービス「NHK ONE」の利用にあたり、オンライン利用者に利用意向の確認を求めています。"
+          "en": "NHK has introduced a user confirmation step for visitors accessing its digital service, NHK ONE.",
+          "ja": "NHKは、デジタルサービス「NHK ONE」にアクセスする利用者向けに利用確認の手順を導入しました。"
         },
         {
-          "en": "When attempting to view certain pages, visitors are prompted to complete a brief confirmation step.",
-          "ja": "特定のページを閲覧しようとすると、訪問者は短い確認ステップを完了するよう求められます。"
+          "en": "To view certain pages on the website, users are now prompted to confirm their usage preferences.",
+          "ja": "ウェブサイト上の特定ページを閲覧するには、利用意向の確認が求められるようになりました。"
         },
         {
-          "en": "This measure is part of NHK's efforts to clarify the terms of service for its online content.",
-          "ja": "この措置は、オンラインコンテンツの利用規約を明確にするためのNHKの取り組みの一環です。"
+          "en": "This notice ensures that viewers are aware of the guidelines before using the platform.",
+          "ja": "この案内は、利用者がプラットフォームを利用する前にガイドラインを確認できるようにするためのものです。"
         },
         {
-          "en": "NHK ONE offers users access to a wide range of news articles, video clips, and broadcast programs.",
-          "ja": "NHK ONEでは、幅広いニュース記事、動画クリップ、放送番組へのアクセスが提供されています。"
+          "en": "The update aims to provide a smoother and more secure experience for online audience members.",
+          "ja": "この更新は、オンラインの視聴者に対してより円滑で安全な体験を提供することを目的としています。"
         },
         {
-          "en": "Users can continue enjoying the web services smoothly once they complete the required confirmation on the screen.",
-          "ja": "画面上で必要な確認を完了すると、利用者は引き続きスムーズにウェブサービスを楽しむことができます。"
+          "en": "Once the simple confirmation is completed, users can continue accessing news and other streaming content.",
+          "ja": "簡単な確認作業が完了すれば、利用者は引き続きニュースやその他の配信コンテンツを閲覧できます。"
         }
       ]
     },
@@ -63,89 +63,85 @@
       "title": "愛知県内で水難事故相次ぐ 2人死亡",
       "title_ja": "愛知県内で水難事故相次ぐ 2人死亡",
       "date": "Sat, 08 Aug 2026 23:06:51 +0900",
-      "summary": "On the 8th, a series of water accidents occurred in the sea and rivers of Aichi Prefecture, claiming two lives.",
+      "summary": "On the 8th, a series of water accidents in the sea and rivers across Aichi Prefecture resulted in two deaths. Authorities are calling for increased caution during water activities.",
       "sentences": [
         {
-          "en": "On the 8th, a series of tragic water accidents occurred in Aichi Prefecture.",
-          "ja": "8日、愛知県内で悲惨な水難事故が相次ぎました。"
+          "en": "On the 8th, a series of water accidents occurred in the sea and rivers across Aichi Prefecture.",
+          "ja": "8日、愛知県内の海や川で水難事故が相次いで発生しました。"
         },
         {
-          "en": "The incidents took place in both sea and river areas across the region.",
-          "ja": "事故は地域内の海と川の両方で発生しました。"
+          "en": "Tragically, two people lost their lives in separate incidents during the day.",
+          "ja": "悲しいことに、この日別々の事故で2人が命を落としました。"
         },
         {
-          "en": "Unfortunately, two people lost their lives in these separate accidents.",
-          "ja": "残念ながら、これらの別々の事故により2人が死亡しました。"
+          "en": "One of the accidents took place in a river, while another was reported in the ocean.",
+          "ja": "事故のうち1件は川で発生し、もう1件は海で報告されました。"
         },
         {
-          "en": "Local authorities are reminding everyone to remain extra cautious during water activities.",
-          "ja": "地元の当局は、水辺での活動中に十分注意するよう人々に呼びかけています。"
+          "en": "Emergency workers rushed to the scenes, but both individuals were later pronounced dead.",
+          "ja": "救急隊員が現場に急行しましたが、その後2人とも死亡が確認されました。"
         },
         {
-          "en": "It is essential to check safety conditions and wear life jackets when spending time near rivers or the sea.",
-          "ja": "川や海などで過ごす際は、安全状況を確認しライフジャケットを着用することが大切です。"
+          "en": "With the increase in water activities, police and fire departments are urging people to stay safe around water.",
+          "ja": "水辺でのレジャーが増える中、警察や消防は水辺での安全確保を呼びかけています。"
         }
       ]
     },
     {
       "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html",
       "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
-      "title_ja": "NHK ONEの利用意向確認手続きについて",
+      "title_ja": "NHK ONEのご利用確認について",
       "date": "Sat, 08 Aug 2026 20:53:49 +0900",
-      "summary": "NHK is asking digital users to confirm their intention of use when accessing content on its platform, NHK ONE.",
+      "summary": "NHK is asking users to confirm their intention to view content on its online platform, NHK ONE. This measure aims to provide clear guidance and a secure environment for online viewers.",
       "sentences": [
         {
-          "en": "NHK has introduced a user confirmation process for its digital service, NHK ONE.",
-          "ja": "NHKはデジタルサービス「NHK ONE」において、利用意向の確認手続きを導入しました。"
+          "en": "Japan's public broadcaster, NHK, is asking users to confirm their intent when accessing certain web pages.",
+          "ja": "日本の公共放送局であるNHKは、特定のウェブページにアクセスする際、ユーザーにご利用意向の確認を求めています。"
         },
         {
-          "en": "To view specific pages and articles, visitors are asked to confirm their intention of use.",
-          "ja": "特定のページや記事を閲覧するには、訪問者は利用意向の確認を求められます。"
+          "en": "This confirmation step appears prior to viewing the requested online content.",
+          "ja": "この確認ステップは、希望するオンラインコンテンツを閲覧する前に表示されます。"
         },
         {
-          "en": "This notice appears prior to granting access to the full content on the website.",
-          "ja": "この案内は、ウェブサイト上のコンテンツ全文へのアクセスが許可される前に表示されます。"
+          "en": "The request is related to the usage terms of NHK's digital service, NHK ONE.",
+          "ja": "このお願いは、NHKのデジタルサービス「NHK ONE」の利用条件に関連するものです。"
         },
         {
-          "en": "The step is designed to help manage digital services and better understand audience needs.",
-          "ja": "この手順は、デジタルサービスを管理し、視聴者のニーズをよりよく把握するために設計されています。"
+          "en": "Users are encouraged to review the service details before proceeding to the page.",
+          "ja": "ユーザーはページに進む前に、サービスの詳細を確認することが推奨されています。"
         },
         {
-          "en": "Users can quickly complete the process by reviewing the terms and selecting their response online.",
-          "ja": "利用者は利用規約を確認し、オンラインで回答を選択することで、すぐに手続きを完了できます。"
+          "en": "NHK continues to update its online procedures to offer a safe browsing experience for everyone.",
+          "ja": "NHKは、すべての人に安全な閲覧体験を提供するために、オンライン上の手続きを更新し続けています。"
         }
       ]
     },
     {
       "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html",
       "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
-      "title_ja": "熱中症の疑いで搬送された九州電力のサイモニ・ヴニランギ選手が死亡",
+      "title_ja": "ラグビーリーグワンのフィジー出身選手が熱中症疑いで死亡",
       "date": "Sat, 08 Aug 2026 20:29:37 +0900",
-      "summary": "Saimoni Vunilagi, a Fijian rugby player for Kyushu Electric Power Kyuden Voltex, has passed away after being hospitalized for suspected heatstroke. His team, which competes in Division 2 of Japan's Rugby League One, announced the tragic news.",
+      "summary": "Kyuden Voltex of Rugby League One announced that Saimoni Vunilagi, a player from Fiji, has passed away after being taken to the hospital with suspected heatstroke.",
       "sentences": [
         {
-          "en": "The Japanese rugby team Kyushu Electric Power Kyuden Voltex has announced tragic news regarding one of its members.",
-          "ja": "日本のラグビーチーム、九州電力キューデンヴォルテクスが、所属選手に関する悲しい知らせを発表しました。"
+          "en": "Kyuden Voltex, a team in Division 2 of Rugby League One, announced the tragic death of one of their players.",
+          "ja": "ラグビーリーグワン2部に所属する九州電力キューデンヴォルテクスは、所属選手が亡くなったという悲しい知らせを発表しました。"
         },
         {
-          "en": "Saimoni Vunilagi, a rugby player originally from Fiji, has passed away.",
-          "ja": "フィジー出身のラグビー選手、サイモニ・ヴニランギ選手が亡くなりました。"
+          "en": "The player was identified as Saimoni Vunilagi, who was originally from Fiji.",
+          "ja": "亡くなったのは、フィジー出身のサイモニ・ヴニランギ選手であると発表されました。"
         },
         {
-          "en": "According to the team's announcement, he was rushed to the hospital due to suspected heatstroke.",
-          "ja": "チームの発表によると、同選手は熱中症の疑いで病院に緊急搬送されていました。"
+          "en": "According to the team, he was urgently transported to the hospital after showing signs of suspected heatstroke.",
+          "ja": "チームによると、彼は熱中症の疑いで病院に緊急搬送されたとのことです。"
         },
         {
-          "en": "Despite receiving medical care, he unfortunately passed away at the hospital.",
-          "ja": "治療を受けたものの、残念ながら搬送先の病院で死亡が確認されました。"
+          "en": "Despite receiving medical attention, he unfortunately passed away at the hospital shortly after.",
+          "ja": "医療処置を受けたものの、残念ながらその後病院で死亡が確認されました。"
         },
         {
-          "en": "Kyuden Voltex currently competes in Division 2 of Japan's Rugby League One.",
-          "ja": "キューデンヴォルテクスは現在、日本のラグビーリーグワンの2部にあたるディビジョン2に所属しています。"
-        },
-        {
-          "en": "The sudden loss of the talented Fijian player has brought deep grief to his teammates and fans.",
-          "ja": "才能あるフィジー出身選手の突然の悲報は、チームメイトやファンに深い悲しみをもたらしています。"
+          "en": "The sudden loss of the athlete has brought profound sadness to his teammates and fans alike.",
+          "ja": "このアスリートの突然の訃報は、チームメイトやファンに深い悲しみをもたらしています。"
         }
       ]
     }
@@ -155,62 +151,62 @@
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
         "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
-        "title_ja": "NHK ONEのご利用意向確認手続きについて",
+        "title_ja": "NHK ONEの利用意向確認について",
         "date": "Sat, 08 Aug 2026 23:17:32 +0900",
-        "summary": "NHK is asking online users to confirm their intention to use its digital streaming service, NHK ONE.",
+        "summary": "NHK has introduced a user confirmation step for accessing content on its digital platform, NHK ONE. Visitors are requested to verify their intention to use the service before viewing pages.",
         "sentences": [
           {
-            "en": "NHK has updated the access requirements for its online service, NHK ONE.",
-            "ja": "NHKは、オンラインサービス「NHK ONE」のアクセス条件を更新しました。"
+            "en": "NHK has introduced a confirmation step for users accessing its digital platform, NHK ONE.",
+            "ja": "NHKは、デジタルプラットフォーム「NHK ONE」にアクセスする利用者向けに確認手順を導入しました。"
           },
           {
-            "en": "Users visiting the page are now asked to confirm their intention to use the service.",
-            "ja": "ページを訪れたユーザーは、サービスのご利用意向を確認することが求められています。"
+            "en": "Visitors are asked to confirm their intention to use the service before viewing certain pages.",
+            "ja": "閲覧者は、特定のページを表示する前にサービスの利用意向を確認するよう求められます。"
           },
           {
-            "en": "This confirmation process helps clarify how viewers access NHK's digital content.",
-            "ja": "この確認手続きは、視聴者がNHKのデジタルコンテンツにどのようにアクセスするかを明確にするためのものです。"
+            "en": "This measure is designed to clarify user agreement regarding the terms of service.",
+            "ja": "この措置は、利用規約に関する利用者の同意を明確にするために設計されています。"
           },
           {
-            "en": "The platform provides various online features, including news updates and program information.",
-            "ja": "このプラットフォームは、ニュースの更新や番組情報など、さまざまなオンライン機能を提供しています。"
+            "en": "The platform provides detailed information about the terms and conditions for using NHK ONE.",
+            "ja": "このプラットフォームでは、NHK ONEのご利用にあたっての利用規約に関する詳細情報が提供されています。"
           },
           {
-            "en": "Viewers can easily complete the brief verification step on their smartphones or computers.",
-            "ja": "視聴者はスマートフォンやパソコンから簡単に簡単な確認手順を完了できます。"
-          },
-          {
-            "en": "NHK aims to ensure a smoother online viewing experience through this update.",
-            "ja": "NHKはこの更新を通じて、よりスムーズなオンライン視聴体験を提供することを目指しています。"
+            "en": "Users can complete the simple confirmation process directly on the webpage to continue.",
+            "ja": "利用者はウェブページ上で簡単な確認手順を完了することで、そのまま閲覧を続けることができます。"
           }
         ]
       },
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html",
         "title": "愛知県内で水難事故相次ぐ 2人死亡",
-        "title_ja": "愛知県で水難事故が相次ぎ2名死亡",
+        "title_ja": "愛知県内で水難事故が相次ぎ2人死亡",
         "date": "Sat, 08 Aug 2026 23:06:51 +0900",
-        "summary": "On August 8th, two people died in separate water-related accidents in the ocean and a river in Aichi Prefecture. Local authorities are calling for increased caution during water activities.",
+        "summary": "A series of water accidents in Aichi Prefecture on the 8th resulted in two fatalities, prompting local authorities to issue warnings about safety.",
         "sentences": [
           {
-            "en": "On August 8th, a series of water accidents occurred across Aichi Prefecture.",
+            "en": "On the 8th, a series of tragic water accidents occurred in Aichi Prefecture.",
             "ja": "8日、愛知県内で水難事故が相次いで発生しました。"
           },
           {
-            "en": "Two people lost their lives in separate incidents that took place in the ocean and a river.",
-            "ja": "海と川でそれぞれ事故が起き、2人が命を落としました。"
+            "en": "The incidents took place in both coastal and river areas across the region.",
+            "ja": "事故は県内の海と川の双方の地域で発生しました。"
           },
           {
-            "en": "Emergency responders were dispatched to both locations, but unfortunately, neither person survived.",
-            "ja": "両方の現場に救急隊が駆けつけましたが、残念ながら2人とも助かりませんでした。"
+            "en": "According to local authorities, two people lost their lives in these separate events.",
+            "ja": "地元の当局によりますと、これらの別々の事故により2人が死亡しました。"
           },
           {
-            "en": "Local authorities are reminding the public that water conditions can change rapidly and unpredictably.",
-            "ja": "地元の警察や消防は、水辺の状態が急速かつ予測不能に変化する可能性があると注意を促しています。"
+            "en": "Emergency responders were dispatched following reports of people getting into difficulty in the water.",
+            "ja": "水中でトラブルに巻き込まれたという通報を受け、救急隊が出動しました。"
           },
           {
-            "en": "Everyone visiting rivers or coastal areas is urged to take strict safety measures at all times.",
-            "ja": "川や沿岸地域を訪れるすべての人に対し、常に徹底した安全対策を講じるよう呼びかけられています。"
+            "en": "Officials are calling on the public to exercise caution and prioritize safety during water activities.",
+            "ja": "当局は、水辺での活動の際には注意を払い、安全を最優先にするよう呼びかけています。"
+          },
+          {
+            "en": "People are advised to check weather conditions and avoid entering designated hazardous zones.",
+            "ja": "気象情報を事前に確認し、危険な場所には近づかないよう注意が促されています。"
           }
         ]
       }
@@ -219,66 +215,66 @@
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015199951000.html",
         "title": "お盆休みで下りの混雑ピーク 高速道路や新幹線は",
-        "title_ja": "お盆休みの帰省ラッシュがピーク 高速道路や新幹線で混雑",
+        "title_ja": "お盆休みの混雑がピーク 高速道路や新幹線でラッシュ",
         "date": "Sat, 08 Aug 2026 19:49:38 +0900",
-        "summary": "Outbound travel for the Obon holiday peaked on August 8th as people head to their hometowns and tourist spots. Bullet trains were fully booked, and major expressways across Japan experienced heavy traffic jams.",
+        "summary": "Peak travel congestion for the Obon holiday season occurred on August 8th as many people traveled to their hometowns and vacation spots. Outbound Shinkansen trains were largely sold out, and major expressways faced severe traffic jams nationwide.",
         "sentences": [
           {
-            "en": "Outbound travel for the Obon holiday reached its peak on August 8th.",
-            "ja": "お盆休みの下り混雑が、8日にピークを迎えました。"
+            "en": "Travel congestion reached its peak on August 8th as people headed to their hometowns and resort areas for the Obon holiday.",
+            "ja": "お盆休みをふるさとや行楽地で過ごす人たちの帰省ラッシュが、8日にピークを迎えました。"
           },
           {
-            "en": "Many people are traveling to their hometowns or popular vacation spots to spend time with family.",
-            "ja": "多くの人たちが家族と過ごすため、ふるさとや人気の行楽地へ移動しています。"
+            "en": "Outbound Shinkansen bullet trains departing from major cities were mostly fully booked throughout the day.",
+            "ja": "大都市を出発する新幹線の「下り」列車は、終日ほとんどが満席となりました。"
           },
           {
-            "en": "Most outbound Shinkansen bullet trains were completely fully booked throughout the day.",
-            "ja": "新幹線の下り列車は、一日を通して多くの便が満席となりました。"
+            "en": "Expressway networks across Japan are also experiencing heavy traffic jams starting from early in the morning.",
+            "ja": "また、日本全国の高速道路でも、早朝から激しい交通渋滞が発生しています。"
           },
           {
-            "en": "In addition, expressways across the country are experiencing severe traffic congestion.",
-            "ja": "また、全国各地の高速道路でも激しい交通渋滞が発生しています。"
+            "en": "Major highways saw long queues of vehicles as millions of travelers hit the road at the same time.",
+            "ja": "数百万人の旅行者が一斉に移動を開始したため、主要な高速道路では長蛇の列ができました。"
           },
           {
-            "en": "Travelers are advised to check the latest traffic updates before setting off.",
-            "ja": "旅行者には、出発前に最新の交通情報を確認することが勧められています。"
+            "en": "Travelers are advised to check the latest transit information and allow plenty of time for their journeys.",
+            "ja": "旅行者は最新の交通情報を確認し、十分に余裕をもって移動することが勧められています。"
           }
         ]
       },
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200061000.html",
         "title": "熊本県内 避難情報 124か所 6591人が避難【8月8日】",
-        "title_ja": "熊本県内の地震被害と避難状況（8月8日時点）",
+        "title_ja": "熊本県の地震被害状況と避難者数（8月8日発表）",
         "date": "Sat, 08 Aug 2026 17:52:08 +0900",
-        "summary": "As of August 8th, thousands of residents in Kumamoto Prefecture remain in shelters following a severe earthquake. Local authorities report that the death toll has reached 39, with damage confirmed for over 18,000 homes.",
+        "summary": "As of August 8, Kumamoto Prefecture reported 39 deaths and over 6,500 evacuees following the recent earthquake. More than 18,000 houses have sustained damage across the prefecture.",
         "sentences": [
           {
-            "en": "On the morning of August 8th, the Kumamoto Prefectural Disaster Countermeasures Headquarters released an update on the earthquake damage.",
-            "ja": "8日午前、熊本県災害対策本部は地震による被害状況の最新情報を発表しました。"
+            "en": "On the morning of August 8th, Kumamoto Prefecture released an updated report on the damage caused by the recent earthquake.",
+            "ja": "8月8日午前、熊本県は最近の地震による被害状況の最新報告を発表しました。"
           },
           {
-            "en": "Authorities are currently investigating two deaths to determine if they were directly caused by the earthquake.",
-            "ja": "当局は現在、今回の地震による「直接死」かどうかについて、2件の死亡例を調査しています。"
+            "en": "The total death toll in the prefecture has reached 39, which includes one suspected disaster-related death.",
+            "ja": "災害関連死の疑いがある1人を含め、県内の死者数はあわせて39人に達しました。"
           },
           {
-            "en": "This brings the total death toll in the prefecture to 39, which includes one suspected disaster-related death.",
-            "ja": "これにより、災害関連死の疑いがある1人を含め、県内の死者数はあわせて39人となりました。"
+            "en": "Officials are currently investigating whether two recent deaths were directly caused by the quake.",
+            "ja": "当局は現在、直近の2人の死亡が地震による直接的なものかどうかを調査しています。"
           },
           {
             "en": "In addition, 23 people have been reported seriously injured across the region.",
-            "ja": "さらに、地域全体で23人が重傷を負ったと報告されています。"
+            "ja": "さらに、県内全域で23人が重傷を負ったと報告されています。"
           },
           {
-            "en": "Currently, 124 evacuation shelters are open throughout the prefecture, accommodating 6,591 residents.",
-            "ja": "現在、県内全域で124か所の避難所が開設されており、6,591人の住民が避難しています。"
+            "en": "Currently, 124 evacuation shelters are open, housing nearly 6,600 residents.",
+            "ja": "現在、124か所の避難所が開設されており、6,600人近くの住民が避難しています。"
           },
           {
-            "en": "Widespread damage to housing has also been confirmed, affecting more than 18,000 structures.",
-            "ja": "住宅被害も広範囲で確認されており、1万8000棟以上の建物に影響が出ています。"
+            "en": "Reports show extensive damage to housing, affecting a total of over 18,000 structures.",
+            "ja": "住宅への広範な被害も報告されており、影響を受けた建物はあわせて1万8,000棟を超えています。"
           },
           {
-            "en": "Among these, nearly 700 homes were completely destroyed, while thousands of others suffered partial damage or are still being assessed.",
-            "ja": "このうち700棟近くの住宅が全壊し、その他の数千棟も半壊や一部破損の被害を受けたほか、現在も調査が進められています。"
+            "en": "Nearly 700 homes were completely destroyed, while thousands of others suffered partial damage or remain under assessment.",
+            "ja": "約700棟の住宅が全壊したほか、数千棟が一部破損したか、現在も調査中となっています。"
           }
         ]
       }
@@ -287,58 +283,62 @@
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200241000.html",
         "title": "「みちびき」打ち上げは11日に再延期 気象条件が整わず JAXA",
-        "title_ja": "「みちびき」7号機の打ち上げが11日に再延期",
+        "title_ja": "「みちびき」7号機の打ち上げが気象不順で11日に再延期",
         "date": "Sat, 08 Aug 2026 16:37:08 +0900",
-        "summary": "JAXA has rescheduled the launch of Japan's Michibiki No. 7 GPS satellite to August 11 due to unfavorable weather conditions. This marks the second time the mission has been delayed this month.",
+        "summary": "JAXA has postponed the launch of Japan's Michibiki satellite for the second time in August due to unfavorable weather conditions. The launch from the Tanegashima Space Center is now rescheduled for August 11th.",
         "sentences": [
           {
-            "en": "Japan's space agency, JAXA, has announced another delay for the launch of its latest satellite.",
-            "ja": "宇宙航空研究開発機構（JAXA）は、最新衛星の打ち上げを再び延期すると発表しました。"
+            "en": "Japan's space agency, JAXA, has once again postponed the launch of the Michibiki satellite.",
+            "ja": "宇宙航空研究開発機構（JAXA）は、衛星「みちびき」の打ち上げを再度延期したと発表しました。"
           },
           {
-            "en": "The Michibiki No. 7 satellite was originally scheduled to lift off on August 10th from the Tanegashima Space Center in Kagoshima Prefecture.",
+            "en": "The Michibiki No. 7 satellite was originally scheduled to be launched on August 10th from the Tanegashima Space Center in Kagoshima Prefecture.",
             "ja": "「みちびき」7号機は、もともと8月10日に鹿児島県の種子島宇宙センターから打ち上げられる予定でした。"
           },
           {
-            "en": "However, JAXA decided to postpone the launch to August 11th due to unfavorable weather conditions.",
+            "en": "However, JAXA decided to push the launch back to August 11th because weather conditions were not favorable.",
             "ja": "しかし、JAXAは気象条件が整わないことから、打ち上げを8月11日に延期することを決定しました。"
           },
           {
-            "en": "Michibiki is part of a satellite network often referred to as the Japanese version of GPS.",
-            "ja": "「みちびき」は、日本版GPSとも呼ばれる衛星ネットワークの一部です。"
+            "en": "The Michibiki series is often described as the Japanese version of the Global Positioning System, or GPS.",
+            "ja": "「みちびき」シリーズは、日本版GPS（全地球測位システム）とも呼ばれています。"
           },
           {
-            "en": "This is the second time the launch of this satellite has been pushed back since the beginning of August.",
-            "ja": "この衛星の打ち上げ延期は、8月に入ってからこれで2度目となります。"
+            "en": "This is the second time the satellite launch has been delayed since the start of August.",
+            "ja": "打ち上げの延期は、8月に入ってから2度目となります。"
+          },
+          {
+            "en": "Officials will continue to monitor local weather conditions leading up to the new launch window.",
+            "ja": "関係者は、新たな打ち上げ時間帯に向けて現地の天候状況を注視し続けます。"
           }
         ]
       },
       {
         "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199251000.html",
         "title": "台風で打ち上げ延期「みちびき7号機」 8月10日打ち上げ JAXA",
-        "title_ja": "NHKのデジタルサービス利用時における意向確認について",
+        "title_ja": "NHK ONEのご利用における確認手続きについて",
         "date": "Fri, 07 Aug 2026 17:23:49 +0900",
-        "summary": "NHK has introduced a user intention confirmation process for its online services. Visitors are asked to complete this step to access certain pages and features.",
+        "summary": "NHK ONE now requires visitors to confirm their intention to use the service before accessing web pages.",
         "sentences": [
           {
-            "en": "NHK has updated its digital platform guidelines to enhance the overall user experience.",
-            "ja": "NHKは、全体的なユーザー体験を向上させるためにデジタルプラットフォームのガイドラインを更新しました。"
+            "en": "NHK has announced a new step for visitors accessing its digital service, NHK ONE.",
+            "ja": "NHKは、デジタルサービス「NHK ONE」にアクセスする閲覧者に対し、新たな手続きを求めています。"
           },
           {
-            "en": "When accessing certain pages, visitors are now asked to confirm their usage intentions.",
-            "ja": "一部のページにアクセスする際、訪問者は利用意向の確認を求められるようになりました。"
+            "en": "To view content on the website, users are now asked to confirm their intention to use the service.",
+            "ja": "ウェブサイト上のコンテンツを閲覧するには、ご利用意向の確認が必要となりました。"
           },
           {
-            "en": "This confirmation is a necessary step when using online services like NHK ONE.",
-            "ja": "この確認は、NHK ONEなどのオンラインサービスを利用する際に必要な手順です。"
+            "en": "This confirmation message appears prior to viewing the requested page.",
+            "ja": "この確認メッセージは、目的のページを閲覧する前に表示されます。"
           },
           {
-            "en": "By completing this quick process, users can continue browsing news articles without interruption.",
-            "ja": "この簡単な手続きを完了することで、ユーザーは中断することなくニュース記事の閲覧を続けることができます。"
+            "en": "The requirement is part of the updated guidelines for using the NHK ONE platform.",
+            "ja": "この取り組みは、NHK ONEプラットフォームのご利用にあたっての最新ガイドラインの一部です。"
           },
           {
-            "en": "The system aims to provide a safer and more tailored browsing environment for all viewers.",
-            "ja": "このシステムは、すべての視聴者により安全で最適化された閲覧環境を提供することを目的としています。"
+            "en": "Visitors need to complete this simple check to continue browsing the site smoothly.",
+            "ja": "サイトを引き続き円滑に閲覧するには、この簡単な確認を完了する必要があります。"
           }
         ]
       }
@@ -347,58 +347,58 @@
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html",
         "title": "「なりすまし広告」詐欺対策強化を 政府がSNS事業者に要請",
-        "title_ja": "NHK ONEの利用意向確認について",
+        "title_ja": "NHK ONEのご利用に関する意向確認のお願い",
         "date": "Sat, 08 Aug 2026 10:04:37 +0900",
-        "summary": "NHK has introduced a user confirmation step for visitors accessing its digital service, NHK ONE. Users must confirm their intention to use the platform before viewing certain content.",
+        "summary": "NHK ONE is asking users to confirm their usage intentions when accessing certain web pages. Users must complete this simple step before viewing the content.",
         "sentences": [
           {
-            "en": "NHK has introduced a user confirmation process for visitors accessing its online service, NHK ONE.",
-            "ja": "NHKは、オンラインサービス「NHK ONE」の利用者に対して、利用意向の確認手続きを導入しました。"
+            "en": "Users visiting certain pages on NHK ONE are requested to confirm their intention of use.",
+            "ja": "NHK ONEの一部のページを閲覧する際、ご利用意向の確認が求められています。"
           },
           {
-            "en": "To view certain pages, users are now required to confirm their intention to use the platform.",
-            "ja": "特定のページを閲覧するには、サービスを利用する意思があることを確認する必要があります。"
+            "en": "This procedure is required before viewers can access the main content of the service.",
+            "ja": "この手続きは、利用者がサービスのメインコンテンツにアクセスする前に必要となります。"
           },
           {
-            "en": "This procedure aims to inform users about the guidelines for accessing public broadcasting content online.",
-            "ja": "この手続きは、公共放送のコンテンツをオンラインで利用する際のガイドラインをユーザーに周知することを目的としています。"
+            "en": "To proceed to your desired page, please follow the instructions on the screen.",
+            "ja": "ご希望のページへ進むには、画面上の指示に従ってください。"
           },
           {
-            "en": "Visitors can proceed to the main content after completing a quick verification step on the website.",
-            "ja": "ユーザーは、ウェブサイト上で簡単な確認ステップを完了することで、メインコンテンツに進むことができます。"
+            "en": "NHK aims to ensure a safe and smooth experience for everyone using its online platform.",
+            "ja": "NHKは、オンラインプラットフォームを利用するすべての人に安全でスムーズな体験を提供することを目指しています。"
           },
           {
-            "en": "NHK continues to update its digital services to ensure smooth and clear access for all viewers.",
-            "ja": "NHKは、すべての視聴者が円滑かつ明確にアクセスできるよう、デジタルサービスの更新を進めています。"
+            "en": "Make sure to review the terms carefully before confirming your use of the website.",
+            "ja": "ウェブサイトの利用を確定する前に、利用条件をよくご確認ください。"
           }
         ]
       },
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015199761000.html",
         "title": "カリブ海のトリニダード・トバゴと協力推進で一致 茂木外相",
-        "title_ja": "NHKのウェブサービスご利用に関する確認案内",
+        "title_ja": "NHK ONEのご利用意向確認について",
         "date": "Sat, 08 Aug 2026 07:48:27 +0900",
-        "summary": "NHK is asking visitors to confirm their usage intention before accessing certain web pages on its online platform.",
+        "summary": "NHK ONE requires users to confirm their intention of use before accessing certain pages on its online platform.",
         "sentences": [
           {
-            "en": "To access this webpage, users are requested to confirm their intention to use the service.",
-            "ja": "このページを閲覧するには、サービスのご利用意向の確認が必要となります。"
+            "en": "Users visiting certain pages on NHK ONE are requested to confirm their intention of use.",
+            "ja": "NHK ONEの特定のページを閲覧する際、利用意向の確認が求められています。"
           },
           {
-            "en": "This process is part of the updated guidelines for using NHK's online platform.",
-            "ja": "この手続きは、NHKのオンラインプラットフォームのご利用にあたっての確認事項の一部です。"
+            "en": "This confirmation is necessary before you can view the full content of the page.",
+            "ja": "ページの全コンテンツを閲覧するには、まずこの確認を行う必要があります。"
           },
           {
-            "en": "The public broadcaster aims to provide a safe and reliable digital environment for all viewers.",
-            "ja": "NHKはすべての視聴者に対して、安全で信頼できるデジタル環境を提供することを目指しています。"
+            "en": "NHK ONE is a digital service operated by Japan's public broadcasting organization.",
+            "ja": "NHK ONEは、日本の公共放送組織が運営するデジタルサービスです。"
           },
           {
-            "en": "Visitors can easily complete the confirmation process by following the on-screen instructions.",
-            "ja": "利用者は画面上の指示に従うことで、簡単に確認手続きを完了することができます。"
+            "en": "The prompt ensures that users agree to the notice before proceeding.",
+            "ja": "この案内は、利用者が先に進む前に注意事項を確認していることを確実にするためのものです。"
           },
           {
-            "en": "Once the confirmation is complete, you will be able to access the requested content smoothly.",
-            "ja": "確認が完了すると、目的のコンテンツにスムーズにアクセスできるようになります。"
+            "en": "By following the on-screen instructions, visitors can easily access the desired information.",
+            "ja": "画面上の指示に従うことで、訪問者は希望する情報に簡単にアクセスできます。"
           }
         ]
       }
@@ -407,58 +407,58 @@
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html",
         "title": "オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ",
-        "title_ja": "オープンAI、AIモデル「アストラ」の開発を一時中断",
+        "title_ja": "オープンAIが新モデルの開発を一時中断　サイバー攻撃リスクを懸念",
         "date": "Sat, 08 Aug 2026 15:10:11 +0900",
-        "summary": "OpenAI has temporarily suspended the development of its new AI model, Astra, over cyberattack concerns. The company explained that the model's advanced capabilities might allow it to carry out severe cyberattacks autonomously.",
+        "summary": "OpenAI has announced a temporary pause in the development of its AI model 'Astra' over concerns that it could autonomously execute serious cyberattacks. The decision comes as the model's rapidly improving capabilities raise safety questions.",
         "sentences": [
           {
-            "en": "OpenAI, the American company behind ChatGPT, announced on the 7th that it has temporarily paused the development of its AI model, Astra.",
-            "ja": "ChatGPTを手がけるアメリカのオープンAIは7日、AIモデル「アストラ」の開発を一時中断したと発表しました。"
+            "en": "OpenAI, the American company behind ChatGPT, announced on the 7th that it has temporarily paused the development of its AI model 'Astra.'",
+            "ja": "生成AIの「ChatGPT」を手がけるアメリカのオープンAIは7日、AIモデル「アストラ」の開発を一時中断したと発表しました。"
           },
           {
-            "en": "The company explained that the decision was made due to a significant increase in the model's overall capabilities.",
-            "ja": "同社は、モデルの能力が大幅に向上したことを受けてこの決定に至ったと説明しています。"
+            "en": "The company explained that the model's capabilities have improved significantly.",
+            "ja": "同社は、モデルの能力が大幅に向上したことが理由であると説明しています。"
           },
           {
-            "en": "Because of this rapid advancement, safety experts could not rule out potential security risks.",
-            "ja": "この急速な進化により、安全上の潜在的なリスクを排除することができなくなりました。"
+            "en": "Because of these advances, they cannot rule out the possibility that the AI might execute serious cyberattacks on its own judgment.",
+            "ja": "こうした進化により、AIが自らの判断で重大なサイバー攻撃を実行するおそれが排除できないとしています。"
           },
           {
-            "en": "Specifically, there is a concern that the AI might execute severe cyberattacks on its own judgment.",
-            "ja": "具体的には、AIが自らの判断で重大なサイバー攻撃を実行するおそれが懸念されています。"
+            "en": "This risk has highlighted the growing need for strict safety guidelines as artificial intelligence continues to evolve rapidly.",
+            "ja": "人工知能が急速に進化し続ける中で、このリスクは厳格な安全ガイドラインの必要性を浮き彫りにしています。"
           },
           {
-            "en": "As a result, OpenAI chose to halt development until safety and risk evaluations can be thoroughly addressed.",
-            "ja": "その結果、オープンAIは安全面やリスクの評価に徹底的に対処できるまで、開発を停止することを選択しました。"
+            "en": "OpenAI plans to focus on assessing safety risks and building stronger defenses before taking further steps.",
+            "ja": "オープンAIは、次の段階に進む前に、安全リスクの評価とより強固な防御体制の構築に注力する計画です。"
           }
         ]
       },
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015199771000.html",
         "title": "「なりすまし広告」詐欺対策強化を 政府がSNS事業者に要請",
-        "title_ja": "NHKのオンラインサービス「NHK ONE」のご利用確認について",
+        "title_ja": "NHK ONEのご利用確認について",
         "date": "Sat, 08 Aug 2026 10:04:37 +0900",
-        "summary": "NHK is asking users to confirm their intent to use its online service, NHK ONE, before accessing content. This process ensures users understand the terms and guidelines of the platform.",
+        "summary": "NHK has introduced a user intention confirmation step for accessing content on its online platform, NHK ONE.",
         "sentences": [
           {
-            "en": "NHK has announced a confirmation process for users accessing its online platform, NHK ONE.",
-            "ja": "NHKは、オンラインプラットフォーム「NHK ONE」にアクセスする利用者向けの確認手続きを案内しています。"
+            "en": "Japan's public broadcaster, NHK, is updating the user requirements for its online platform.",
+            "ja": "日本の公共放送であるNHKは、オンラインプラットフォームの利用要件を更新しています。"
           },
           {
-            "en": "Before viewing certain pages, visitors are asked to confirm their intention to use the service.",
-            "ja": "特定のページを閲覧する前に、訪問者はサービスの利用意向を確認するよう求められます。"
+            "en": "To view certain pages on NHK ONE, users are now required to confirm their usage intentions.",
+            "ja": "NHK ONEで特定のページを閲覧するには、利用意向の確認が必要となりました。"
           },
           {
-            "en": "This step ensures that users are aware of the updated guidelines and terms of use.",
-            "ja": "このステップにより、利用者が更新されたガイドラインや利用規約を把握できるようになります。"
+            "en": "This simple confirmation step appears before users can access the main content.",
+            "ja": "この簡単な確認ステップは、ユーザーがメインコンテンツにアクセスする前に表示されます。"
           },
           {
-            "en": "Once the confirmation is completed, users can seamlessly access news articles and broadcast content.",
-            "ja": "確認が完了すると、利用者はニュース記事や放送コンテンツにスムーズにアクセスできるようになります。"
+            "en": "The initiative aims to provide a clearer understanding of how digital services are being utilized.",
+            "ja": "この取り組みは、デジタルサービスがどのように利用されているかをより明確に把握することを目的としています。"
           },
           {
-            "en": "NHK encourages all visitors to review the terms carefully when prompted on the screen.",
-            "ja": "NHKはすべての訪問者に対し、画面に表示された際には規約をよく確認するよう呼びかけています。"
+            "en": "Visitors are encouraged to complete the process on the official site to continue enjoying the services.",
+            "ja": "サービスを引き続き楽しむために、利用者は公式サイトでこの手続きを完了することが推奨されています。"
           }
         ]
       }
@@ -467,33 +467,125 @@
       {
         "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html",
         "title": "イチローさん マリナーズOBのホームラン競争でファンわかせる",
-        "title_ja": "NHK ONEのご利用意向確認について",
+        "title_ja": "NHK ONEのご利用確認について",
         "date": "Sat, 08 Aug 2026 20:55:50 +0900",
-        "summary": "NHK is asking users to confirm their intention to use its service, NHK ONE, before viewing certain web pages.",
+        "summary": "NHK is asking users to confirm their intention to use the service before accessing content on the NHK ONE platform.",
         "sentences": [
           {
-            "en": "NHK has introduced a user confirmation process for accessing certain content on its online platform.",
-            "ja": "NHKは、オンラインプラットフォーム上の特定のコンテンツにアクセスするための利用確認手続きを導入しました。"
+            "en": "NHK is asking users to confirm their intention before accessing certain content on its online service.",
+            "ja": "NHKは、オンラインサービス上の特定のコンテンツにアクセスする前に、利用意向の確認を求めています。"
           },
           {
-            "en": "To view specific pages, visitors are now requested to confirm their intention to use the service known as NHK ONE.",
-            "ja": "特定のページを閲覧するには、訪問者はNHK ONEとして知られるサービスのご利用意向を確認することが求められます。"
+            "en": "This procedure is required when using the newly launched NHK ONE platform.",
+            "ja": "この手続きは、新しく開始された「NHK ONE」プラットフォームを利用する際に必要となります。"
           },
           {
-            "en": "This procedure helps ensure that users agree to the service terms before proceeding to the main content.",
-            "ja": "この手続きは、利用者がメインコンテンツに進む前にサービス利用規約を確認し同意するのに役立ちます。"
+            "en": "Users are advised to check the terms and conditions to ensure a smooth viewing experience.",
+            "ja": "スムーズな視聴体験を確実にするため、利用者には利用規約の確認が推奨されています。"
           },
           {
-            "en": "The prompt guides website visitors through a brief confirmation step before granting full access.",
-            "ja": "この案内表示は、ウェブサイトの訪問者に簡単な確認手順を行ってもらい、その後に閲覧アクセスを許可します。"
+            "en": "Once you complete the confirmation, you will be able to access various online news and programs.",
+            "ja": "確認を完了すると、オンライン上のさまざまなニュースや番組にアクセスできるようになります。"
           },
           {
-            "en": "If you encounter this notification while browsing, simply follow the on-screen instructions to continue.",
-            "ja": "閲覧中にこの通知が表示された場合は、画面の指示に従って操作を続けてください。"
+            "en": "For more detailed information regarding the usage of NHK ONE, please refer to the official website.",
+            "ja": "NHK ONEのご利用に関する詳細は、公式サイトをご確認ください。"
+          }
+        ]
+      },
+      {
+        "url": "http://www3.nhk.or.jp/news/html/20260808/k10015199681000.html",
+        "title": "【動画】中国 北京で人気のレトロ写真館",
+        "title_ja": "北京で人気のレトロ写真館 若者の間で80〜90年代ブーム",
+        "date": "Sat, 08 Aug 2026 20:25:15 +0900",
+        "summary": "A unique photo studio in Beijing is gaining popularity among young Chinese people by offering a nostalgic look back at the 1980s and 1990s. Visitors can experience retro lifestyles while taking memorable photos in vintage settings.",
+        "sentences": [
+          {
+            "en": "A retro boom is quietly spreading among young people in China.",
+            "ja": "中国の若者の間で、ひそかなレトロブームが広がっています。"
+          },
+          {
+            "en": "In Beijing, a unique photo studio has been drawing attention for recreating life in the 1980s and 1990s.",
+            "ja": "北京では、1980年代と90年代の生活を再現した一風変わった写真館が注目を集めています。"
+          },
+          {
+            "en": "Inside the studio, the sets are decorated with nostalgic furniture, old household appliances, and vintage items from that era.",
+            "ja": "スタジオのセット内には、当時の懐かしい家具や古い家電、ヴィンテージ品が飾られています。"
+          },
+          {
+            "en": "Visitors can dress up in retro clothing and take photos while experiencing what daily life was like back then.",
+            "ja": "来訪者はレトロな衣装に身を包み、当時の日常がどのようなものだったかを体験しながら写真を撮影できます。"
+          },
+          {
+            "en": "Many young customers enjoy the studio as a fun way to connect with their parents' generation.",
+            "ja": "多くの若い客が、親の世代とつながる楽しい方法としてこの写真館を楽しんでいます。"
+          },
+          {
+            "en": "This trend reflects a growing interest among youth in exploring the history and simple charm of past decades.",
+            "ja": "このトレンドは、過去の時代の歴史やシンプルな魅力に触れたいという若者の関心の高まりを反映しています。"
           }
         ]
       }
     ],
-    "スポーツ": []
+    "スポーツ": [
+      {
+        "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200281000.html",
+        "title": "【プロ野球結果】中日 首位阪神に勝利 今シーズン初の5連勝",
+        "title_ja": "NHK ONEのご利用案内と意向確認について",
+        "date": "Sun, 09 Aug 2026 01:38:10 +0900",
+        "summary": "Visitors are asked to confirm their intention before accessing NHK ONE content. Following these terms ensures safe and smooth access to the online service.",
+        "sentences": [
+          {
+            "en": "To view this page, users are asked to confirm their intention to use the service.",
+            "ja": "このページを見るには、サービスのご利用意向の確認をお願いしています。"
+          },
+          {
+            "en": "This procedure applies to everyone accessing content on NHK ONE.",
+            "ja": "この手順は、NHK ONEのコンテンツにアクセスするすべての人に適用されます。"
+          },
+          {
+            "en": "Please take a moment to review the terms and guidelines regarding the use of the platform.",
+            "ja": "プラットフォームのご利用に関する規約やガイドラインを事前にご確認ください。"
+          },
+          {
+            "en": "By confirming your choice, you can smoothly proceed to the requested content.",
+            "ja": "選択を確認することで、目的のコンテンツへとスムーズに進むことができます。"
+          },
+          {
+            "en": "These steps help ensure a safe and reliable online viewing environment for all users.",
+            "ja": "これらの手順は、すべてのユーザーに安全で信頼性の高いオンライン視聴環境を確保するのに役立ちます。"
+          }
+        ]
+      },
+      {
+        "url": "http://www3.nhk.or.jp/news/html/20260809/k10015200371000.html",
+        "title": "高校野球 夏の甲子園【大会5日目の見どころ】",
+        "title_ja": "夏の甲子園 大会5日目の見どころ",
+        "date": "Sun, 09 Aug 2026 00:37:15 +0900",
+        "summary": "Day five of the Summer High School Baseball Tournament features four exciting first-round matches as teams compete for a spot in the next round.",
+        "sentences": [
+          {
+            "en": "The National High School Baseball Championship, commonly known as Summer Koshien, has reached its fifth day.",
+            "ja": "「夏の甲子園」として知られる全国高校野球選手権大会は、大会5日目を迎えました。"
+          },
+          {
+            "en": "Four exciting first-round games are scheduled to be played today.",
+            "ja": "本日は、熱戦が期待される1回戦の4試合が行われる予定です。"
+          },
+          {
+            "en": "Teams from across Japan will compete fiercely to advance to the next round of the tournament.",
+            "ja": "次のラウンドへ進出するため、全国から集まったチームが激しい戦いを繰り広げます。"
+          },
+          {
+            "en": "Fans are eagerly watching to see which schools will emerge victorious from these matches.",
+            "ja": "ファンたちは、どの学校がこれらの試合を制して勝ち上がるのかを熱心に見守っています。"
+          },
+          {
+            "en": "Be sure to stay tuned for all the action and highlights from today's games at Koshien Stadium.",
+            "ja": "甲子園球場で行われる本日の試合の熱戦の模様と見どころを、ぜひお見逃しなく。"
+          }
+        ]
+      }
+    ]
   }
 }
